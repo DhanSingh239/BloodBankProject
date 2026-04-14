@@ -1,0 +1,7 @@
+1|Dhan|21|Male|9798431118|Lower Karam Toli|A+
+2|DhaAdil|22|Male|1234567890|Main Road|A-
+3|Rahul Sharma|25|Male|9876543210|Delhi|A+
+4|Priya Singh|30|Female|9123456780|Mumbai|B+
+5|Amit Kumar|28|Male|9988776655|Patna|O+
+6|Neha Gupta|22|Female|9012345678||Kolkata|AB+
+7|Rohit Verma|35|Male|9090909090|Lucknow|A-
